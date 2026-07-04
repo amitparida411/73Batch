@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","9826","has title","chromium","2026-07-03","passed","2026-07-03","","example.spec.ts","",""
+"","10695","get started link","chromium","2026-07-03","passed","2026-07-03","","example.spec.ts","",""
+"","5765","TC001","chromium","2026-07-04","passed","2026-07-04","","TC001.spec.ts","",""
+"","18020","TC_dragdrop","chromium","2026-07-04","passed","2026-07-04","","TC_Dragdrop.spec.ts","",""

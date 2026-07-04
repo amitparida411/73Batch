@@ -1,0 +1,3 @@
+Application opened
+Login is Completed
+Logout is completed
